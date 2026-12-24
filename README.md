@@ -1,4 +1,88 @@
-# Hi 👋, I'm Muhammad Komail
+<div align="center">
+
+# Muhammad Komail
+### Co-Founder & Lead Mobile Engineer @ KORE Tech · Flutter, Mobile Systems & Applied AI
+
+<a href="https://www.linkedin.com/in/muhammad-komail7/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://muhammadkomail.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+</a>
+<a href="https://github.com/punisher9248">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://discordapp.com/users/762249554997018624">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+</a>
+
+</div>
+
+---
+
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>What I’m Building</h3>
+      <ul>
+        <li><b>Mobile Architecture &amp; Shipping:</b> Cross-platform &amp; Android apps with Flutter, Dart, and Kotlin—focused on offline-first UX, store readiness, and release automation.</li>
+        <li><b>Product &amp; Growth Engineering:</b> Multi-app utility catalogs, monetization/mediation workflows, and clean state management.</li>
+        <li><b>Applied AI &amp; Interactive Media:</b> Exploring on-device ML/CV pipelines and 3D/game prototyping.</li>
+      </ul>
+    </td>
+    <td width="42%" valign="top">
+      <h3>Quick Snapshot</h3>
+      <ul>
+        <li><b>Location:</b> Karachi, PK</li>
+        <li><b>Education:</b> B.E. Software Eng. (KIET) · MSc STRATEGOS admit (UniGe)</li>
+        <li><b>Core Stack:</b> Flutter · Dart · Kotlin · Next.js · PostgreSQL</li>
+        <li><b>Sync:</b> Aligned with <a href="https://www.linkedin.com/in/muhammad-komail7/">LinkedIn</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### Interactive Stack & Architecture Explorer
+*(Click any drawer to inspect how I structure work—keeps the page crisp on first glance.)*
+
+<details>
+  <summary><b>📱 Mobile &amp; Release Engineering</b> — Flutter, Dart, Kotlin, Jetpack Compose, CI/CD</summary>
+  <br/>
+  <ul>
+    <li><b>State &amp; Patterns:</b> Riverpod, BLoC, Provider, GetX · Clean Architecture, MVVM, MVC</li>
+    <li><b>Delivery:</b> GitHub Actions, Codemagic, Play Console release pipelines, AdMob &amp; mediation compliance</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🌐 Full-Stack, Backend &amp; Data</b> — Next.js, Node/NestJS, Python/Django, SQL &amp; BaaS</summary>
+  <br/>
+  <ul>
+    <li><b>Web &amp; APIs:</b> Next.js, Tailwind CSS, Node.js, Express.js, NestJS, Django, GraphQL/REST</li>
+    <li><b>Persistence:</b> PostgreSQL, Firebase, Supabase, SQLite, Hive, MongoDB</li>
+  </ul>
+</details>
+
+<details>
+  <summary><b>🤖 Applied AI &amp; Game Prototyping</b> — On-device inference &amp; interactive worlds</summary>
+  <br/>
+  <ul>
+    <li><b>AI / CV:</b> LiteRT/TFLite, ONNX Runtime, MediaPipe, ML Kit, PyTorch, TensorFlow, OpenCV</li>
+    <li><b>Interactive:</b> Unity (C#), Unreal Engine prototypes, Blender/UI workflows</li>
+  </ul>
+</details>
+
+---
+
+### Contribution Graph & Live Activity
+
+<img src="https://ghchart.rshah.org/2563eb/punisher9248" width="100%" alt="Contribution chart for punisher9248" />
+
+<sub>Tip: Keep your pinned repos focused on original apps, architecture templates, and tooling—and move forks/study notes out of the top showcase.</sub>
+
+
+
+<!-- # Hi 👋, I'm Muhammad Komail
 
 🚀 Mobile App Developer | 🤖 Artificial Intelligence Engineer | 🎮 Game Dev Enthusiast
 
@@ -78,4 +162,4 @@
 </p>
 
 
-
+ -->
