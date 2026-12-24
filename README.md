@@ -1,4 +1,4 @@
-# Hi 👋, I'm Muhammad Komail
+<!-- # Hi 👋, I'm Muhammad Komail
 
 🚀 Mobile App Developer | 🤖 Artificial Intelligence Engineer | 🎮 Game Dev Enthusiast
 
@@ -78,4 +78,49 @@
 </p>
 
 
+ -->
 
+
+
+ # Muhammad Komail
+
+**Flutter & Mobile Developer** · Exploring AI Systems & Interactive/Game Engineering  
+Based in Karachi, Pakistan · [LinkedIn](https://www.linkedin.com/in/muhammad-komail7/) · [GitHub](https://github.com/punisher9248)
+
+---
+
+## About
+I build cross-platform mobile applications with **Flutter & Dart**, focusing on clean architecture, predictable state management, and maintainable codebases. Outside of core mobile work, I experiment with applied AI/computer vision workflows and game development prototypes.
+
+- **Primary focus:** Flutter mobile apps, UI/UX implementation, state management, local & cloud persistence
+- **Secondary interests:** Applied ML/CV experimentation, Unity/Unreal prototyping
+- **Engineering habits:** Modular code structure, pragmatic abstractions, clear documentation
+
+---
+
+## Tech Stack
+
+**Mobile & State**  
+`Flutter` · `Dart` · `Riverpod` · `BLoC/Provider` · `GetX`
+
+**Backend & Storage**  
+`Firebase` · `Supabase` · `SQLite / Sqflite`
+
+**AI & Game Prototyping**  
+`Python` · `PyTorch` · `TensorFlow` · `OpenCV` · `NumPy` · `Pandas` · `C#` · `Unity` · `Unreal Engine`
+
+**Architecture & Workflow**  
+`Clean Architecture` · `MVVM` · `MVC` · `SOLID` · `OOP` · `Git` · `Figma` · `Jira` · `Trello` · `Slack`
+
+---
+
+## Language Snapshot
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=punisher9248&layout=compact&theme=tokyonight)
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-komail7/)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/762249554997018624)
