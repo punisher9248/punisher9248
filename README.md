@@ -1,81 +1,4 @@
-<div align="center">
-
-<!-- Wide, low-height banner slot: swap src with an SVG/PNG uploaded to your repo (e.g. ./assets/banner.svg) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:38bdf8&height=130&section=header&text=Muhammad%20Komail&fontSize=36&fontColor=ffffff&desc=Co-Founder%20%26%20Lead%20Mobile%20Engineer%20%40%20KORE%20Tech&descAlignY=72&descSize=15" width="100%" alt="Muhammad Komail Banner" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-komail7/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://muhammadkomail.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/punisher9248)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/762249554997018624)
-
-</div>
-
-## Introduction
-I'm **Muhammad Komail**, a Software Engineer (B.E., KIET) and **Co-Founder & Lead Mobile Engineer at KORE Tech** based in Karachi, Pakistan—with an admission to the **MSc in Engineering Technology for Strategy and Security (STRATEGOS)** at the University of Genoa. My work bridges production mobile engineering (Flutter, Dart, Kotlin), offline-first utility apps with Play Console/AdMob pipelines, and pragmatic full-stack web systems.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Current Focus</b><br/>
-      Shipping multi-app utility catalogs, clean state management, CI/CD release automation, and low-overhead architectures.
-    </td>
-    <td width="50%" valign="top">
-      <b>Also Exploring</b><br/>
-      On-device AI/ML inference (LiteRT, ONNX, MediaPipe, ML Kit) and interactive/game engineering prototypes.
-    </td>
-  </tr>
-</table>
-
-## Interactive Deep Dives
-
-<details>
-  <summary><b>📱 Mobile & Release Engineering</b> — Flutter, Dart, Kotlin, Jetpack Compose</summary>
-  <br/>
-  <ul>
-    <li><b>Architecture &amp; State:</b> Clean Architecture, MVVM, MVC · Riverpod, BLoC, Provider, GetX</li>
-    <li><b>Delivery &amp; Growth:</b> GitHub Actions, Codemagic, Google Play Console, AdMob &amp; mediation compliance</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>🌐 Full-Stack, Backend &amp; Data</b> — Next.js, Node/NestJS, Django, PostgreSQL</summary>
-  <br/>
-  <ul>
-    <li><b>Web &amp; APIs:</b> Next.js, Tailwind CSS, Node.js, Express.js, NestJS, Python/Django, REST/GraphQL</li>
-    <li><b>Storage:</b> PostgreSQL, Firebase, Supabase, SQLite, Hive, MongoDB</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>🤖 Applied AI &amp; Game Prototyping</b> — Edge ML &amp; interactive worlds</summary>
-  <br/>
-  <ul>
-    <li><b>AI / CV:</b> LiteRT/TFLite, ONNX Runtime, MediaPipe, ML Kit, PyTorch, TensorFlow, OpenCV</li>
-    <li><b>Interactive:</b> Unity (C#), Unreal Engine concepts, UI/UX &amp; asset pipelines</li>
-  </ul>
-</details>
-
-<details>
-  <summary><b>🧭 Career &amp; Education Snapshot</b> — Matches LinkedIn &amp; Portfolio</summary>
-  <br/>
-  <ul>
-    <li><b>KORE Tech:</b> Co-Founder &amp; Lead Mobile Engineer (mobile architecture, scoping, releases, monetization)</li>
-    <li><b>Tech Hunt:</b> Flutter Developer (Jan 2023 – Jan 2026)</li>
-    <li><b>Education:</b> B.E. Software Engineering (KIET) · MSc STRATEGOS admit (UniGe)</li>
-  </ul>
-</details>
-
-## Activity & Stack Visuals
-
-<img src="https://ghchart.rshah.org/2563eb/punisher9248" width="100%" alt="GitHub contribution chart" />
-
-<details>
-  <summary><b>View Compact Language Breakdown</b></summary>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=punisher9248&layout=compact&theme=tokyonight" alt="Top Languages" />
-</details>
-
-<!-- # Hi 👋, I'm Muhammad Komail
+# Hi 👋, I'm Muhammad Komail
 
 🚀 Mobile App Developer | 🤖 Artificial Intelligence Engineer | 🎮 Game Dev Enthusiast
 
@@ -155,4 +78,4 @@ I'm **Muhammad Komail**, a Software Engineer (B.E., KIET) and **Co-Founder & Lea
 </p>
 
 
- -->
+
