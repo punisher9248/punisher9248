@@ -1,7 +1,4 @@
-
-
-
-<!-- # Hi 👋, I'm Muhammad Komail
+# Hi 👋, I'm Muhammad Komail
 
 🚀 Mobile App Developer | 🤖 Artificial Intelligence Engineer | 🎮 Game Dev Enthusiast
 
@@ -81,4 +78,4 @@
 </p>
 
 
- -->
+
