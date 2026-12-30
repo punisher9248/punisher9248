@@ -2,7 +2,7 @@
 
 🚀 Mobile App Developer | 📱 Flutter & Native Android | 🏢 Co-Founder @ [KoreTech](https://koretech.vercel.app/)
 
-🌐 **Portfolio:** [muhammadkomail.vercel.app](https://muhammadkomail.vercel.app/) &nbsp;|&nbsp; 🏢 **Company:** [koretech.vercel.app](https://koretech.vercel.app/)
+🌐 **Portfolio:** [muhammadkomail.vercel.app](https://muhammadkomail.vercel.app/) &nbsp;|&nbsp; 🏢 **Company:** [KoreTech](https://koretech.vercel.app/)
 
 ---
 
