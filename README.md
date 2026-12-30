@@ -24,8 +24,6 @@
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Hilt](https://img.shields.io/badge/Hilt-E34F26?style=for-the-badge&logo=android&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 ### State Management & Architecture
 ![Riverpod](https://img.shields.io/badge/Riverpod-42A5F5?style=for-the-badge&logo=flutter&logoColor=white)
@@ -39,7 +37,7 @@
 ![OOP](https://img.shields.io/badge/OOP-283593?style=for-the-badge&logo=abstract&logoColor=white)
 ![UI/UX](https://img.shields.io/badge/UI%20%2F%20UX-F06292?style=for-the-badge&logo=figma&logoColor=white)
 
-### APIs, Real-Time & Supporting Backend *(mostly AI-assisted for side projects)*
+### APIs, Real-Time & Supporting Backend
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
@@ -71,41 +69,10 @@
 
 ---
 
-## 📈 GitHub Activity & Overview
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=punisher9248&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=punisher9248&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=punisher9248&theme=tokyo-night&hide_border=true)
-
-> 💡 *Tip:* Pin 4–6 flagship mobile repositories on your profile so visitors immediately see your Flutter and Android work alongside your stats.
-
----
-
 ## 🌐 Socials & Links
 
 <p align="left">
   <a href="https://muhammadkomail.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://koretech.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/KoreTech-111827?style=for-the-badge&logo=building&logoColor=white" alt="KoreTech" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-komail7" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://discordapp.com/users/762249554997018624" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://medium.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://stackoverflow.com/" target="_blank">
-    <img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="Stack Overflow" />
-  </a>
-  <a href="https://www.youtube.com/" target="_blank">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-</p>
+  <a href="
