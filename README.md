@@ -23,13 +23,17 @@
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Hilt](https://img.shields.io/badge/Hilt-E34F26?style=for-the-badge&logo=android&logoColor=white)
 
 ### State Management & Architecture
 ![Riverpod](https://img.shields.io/badge/Riverpod-42A5F5?style=for-the-badge&logo=flutter&logoColor=white)
 ![BLoC](https://img.shields.io/badge/BLoC-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![GetX](https://img.shields.io/badge/GetX-8E24AA?style=for-the-badge&logo=flutter&logoColor=white)
 ![Provider](https://img.shields.io/badge/Provider-0175C2?style=for-the-badge&logo=flutter&logoColor=white)
+![Coroutines](https://img.shields.io/badge/Coroutines-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Hilt](https://img.shields.io/badge/Hilt-E34F26?style=for-the-badge&logo=android&logoColor=white)
+![Flow / StateFlow](https://img.shields.io/badge/Flow%20%2F%20StateFlow-5C33CF?style=for-the-badge&logo=kotlin&logoColor=white)
+![ViewModel](https://img.shields.io/badge/ViewModel-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![MVI](https://img.shields.io/badge/MVI-00897B?style=for-the-badge&logo=diagram-project&logoColor=white)
 ![MVVM](https://img.shields.io/badge/MVVM-2E7D32?style=for-the-badge&logo=diagram-project&logoColor=white)
 ![MVC](https://img.shields.io/badge/MVC-1565C0?style=for-the-badge&logo=code&logoColor=white)
 ![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-424242?style=for-the-badge&logo=layers&logoColor=white)
