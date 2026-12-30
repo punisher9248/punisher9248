@@ -9,7 +9,7 @@
 ## 👨‍💻 About Me
 - 📱 Mobile Developer specializing in **Flutter** and native **Android (Kotlin & Jetpack Compose)**
 - 🧠 Focused on writing **clean, maintainable, and scalable code** using Clean Architecture & SOLID principles
-- 🛠️ Primarily focused on mobile engineering, while occasionally building supporting web and backend services for personal projects using **AI-assisted development workflows**
+- 🛠️ Dedicated to mobile engineering, while also developing supporting backend APIs for mobile applications and utilizing AI-assisted development to accelerate delivery without compromising code quality
 - 🌱 Continuously learning and adopting modern mobile tools, patterns, and best practices
 
 ---
