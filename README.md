@@ -51,14 +51,23 @@
 ### Databases & Cloud Storage
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-![Hive](https://img.shields.io/badge/Hive-FFA000?style=for-the-badge&logo=flutter&logoColor=black)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Room](https://img.shields.io/badge/Room-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![DataStore](https://img.shields.io/badge/DataStore-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![SharedPreferences](https://img.shields.io/badge/SharedPreferences-5C33CF?style=for-the-badge&logo=android&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Hive](https://img.shields.io/badge/Hive-FFA000?style=for-the-badge&logo=flutter&logoColor=black)
 
 ### SDKs, Payments & Integrations
 ![Google Maps](https://img.shields.io/badge/Google%20Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+![Authorize.Net](https://img.shields.io/badge/Authorize.Net-F26522?style=for-the-badge&logo=visa&logoColor=white)
+![Google AdMob](https://img.shields.io/badge/Google%20AdMob-EA4335?style=for-the-badge&logo=googleads&logoColor=white)
+![Ad Mediation](https://img.shields.io/badge/Ad%20Mediation-1A73E8?style=for-the-badge&logo=googleplay&logoColor=white)
+![FCM](https://img.shields.io/badge/FCM-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![ML Kit](https://img.shields.io/badge/ML%20Kit-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Deep Links](https://img.shields.io/badge/Deep%20Links-0F172A?style=for-the-badge&logo=android&logoColor=white)
 
 ### DevOps, Tooling & Collaboration
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
